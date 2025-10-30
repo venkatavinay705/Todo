@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "todo-4ac53",
+          "appId": "1:893930160623:android:5f892f0f4a6c62cd8fb61a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "todo-4ac53",
+          "configurations": {
+            "android": "1:893930160623:android:5f892f0f4a6c62cd8fb61a",
+            "ios": "1:893930160623:ios:1c560368191362308fb61a",
+            "macos": "1:893930160623:ios:1c560368191362308fb61a",
+            "web": "1:893930160623:web:7578bdc99f60e2f58fb61a",
+            "windows": "1:893930160623:web:24fc6101230271418fb61a"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
